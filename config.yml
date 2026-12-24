@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions, ideas and general feedback
+    url: https://github.com/Lohesh-Kumar-K-N/BIRUSH-Support/discussions
+    about: Use Discussions for questions and open-ended conversations rather than bug reports.
+  - name: Security vulnerability reporting
+    url: https://github.com/Lohesh-Kumar-K-N/BIRUSH-Support/security/advisories/new
+    about: Report suspected security vulnerabilities privately. Do not publish them in Issues or Discussions.

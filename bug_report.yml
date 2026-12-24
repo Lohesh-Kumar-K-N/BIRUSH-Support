@@ -1,0 +1,95 @@
+name: Bug report
+description: Report a problem in the BIRUSH website or a workspace tool.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve BIRUSH. Do not include passwords, private session codes, invitation links, access tokens, personal information or private logs. Report security vulnerabilities privately using the repository's Security policy.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of BIRUSH is affected?
+      options:
+        - Connecting, session code, invitation link or QR
+        - File Transfer
+        - Secure Chat, replies or polls
+        - Voice notes or Voice Links
+        - Video Streams or screen sharing
+        - Shared Clipboard
+        - Studio Canvas
+        - Chess
+        - Workspace or visual interface
+        - Other / not sure
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Describe the problem and any error message shown.
+      placeholder: I was trying to...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      placeholder: I expected BIRUSH to...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Give the shortest sequence that reproduces the problem.
+      placeholder: |
+        1. Open the website.
+        2. Start or join a session.
+        3. Open the affected tool.
+        4. Describe what happens.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: e.g. Chrome 131, Firefox 133, Edge 131
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and operating system
+      placeholder: e.g. Windows 11 laptop, Android phone
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Happened once
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or additional details
+      description: Optional. Attach a screenshot or paste a non-sensitive error message. Remove personal details and secrets first.
+      placeholder: Add any extra information that could help reproduce the issue.
+    validations:
+      required: false
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I removed private codes, invitation links, credentials and personal information.
+          required: true
